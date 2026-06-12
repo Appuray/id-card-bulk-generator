@@ -1,0 +1,6 @@
+{
+  "name": "ID Card Bulk Generator",
+  "description": "Bulk ID card generator that automates replacing text and photos using interactive fabric canvas design layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
